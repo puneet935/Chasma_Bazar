@@ -15,6 +15,84 @@
 
 </head>
 <body>
+<!------------- header line ----------->
+<div class="container-fluid head">
+  <div class="row">
+    <div class="col-lg-10 text-lg-left col-sm-6">
+      <span>𝓐𝓶𝓲𝓽 𝓚𝓾𝓶𝓪𝓻 </span>  
+      <span><i class="fa fa-mobile" aria-hidden="true"> </i> <a class="mobile" href="tel:+8976557757"><b>𝟾𝟿𝟽𝟼𝟻𝟻𝟽𝟽𝟻</b></a></span>
+    </div>
+    <div class="col-lg-1 col-sm-6 text-center appoint">
+        <a class="fa app" style="font-size: 35px;"  data-bs-toggle="modal" data-bs-target="#exampleModal">
+        &#xf2be;</a> 
+    </div>
+  </div>
+</div>
+
+<!-------- modal for appoint direct ---------->
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="col-md pt-5 appoint_modal">
+      <h2>Eye Test Appointment Booking </h2><br>
+      <form class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip01" class="form-label">Your Name</label>
+          <input type="text" class="form-control" id="validationTooltip01" placeholder="Enter Name" required>
+          <div class="valid-tooltip">
+            Looks good!
+          </div>
+        </div>
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip02" class="form-label">Mobile No.</label>
+          <input type="number" class="form-control" id="validationTooltip02" placeholder="Mobile No." required>
+          <div class="valid-tooltip">
+            Looks good!
+          </div>
+        </div>
+        
+
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip04" class="form-label">Location</label>
+          <select class="form-select" id="validationTooltip04" required>
+            <option selected disabled value="">Choose...</option>
+            <option>Borivali</option>
+            <option>Kandivali</option>
+            <option>Dahisar</option>
+            <option>Mira Road</option>
+          </select>
+
+        </div>
+
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltipUsername" class="form-label">Enter Your Address</label>
+          <div class="input-group has-validation">
+             <label for="exampleFormControlTextarea1" class="form-label"></label>
+              <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            <div class="invalid-tooltip">
+              Please choose a unique and valid username.
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <!-- <button class="btn btn-primary" type="submit">Submit form</button> -->
+          <button type="button" class="btn btn-outline-success">Book Now</button>
+        </div>
+      </form>
+    </div>  
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
 <!-- navbar section    -->    
 
 <nav class="navbar navbar-expand-lg navbar-light bg-light">
@@ -402,7 +480,7 @@
           <label for="validationTooltipUsername" class="form-label">Enter Your Address</label>
           <div class="input-group has-validation">
              <label for="exampleFormControlTextarea1" class="form-label"></label>
-  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+              <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
             <div class="invalid-tooltip">
               Please choose a unique and valid username.
             </div>
@@ -499,7 +577,7 @@
     <div class="col-md-3 text-center pt-3">
       <img src="img/logo.png" width="30%" alt=""><br>
       <h5 class=""> 𝓐𝓶𝓲𝓽 𝓚𝓾𝓶𝓪𝓻 </h5>
-      <h5>8976557757</h5>
+      <h5><a class="mobile" href="tel:8976557757">𝟾𝟿𝟽𝟼𝟻𝟻𝟽𝟽𝟻</a></h5>
     </div>
     <div class="col-md-2">
       <h3>About</h3>
