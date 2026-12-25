@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chasma_Bajar</title>
+<!-- link with css -->
+ <link rel="stylesheet" href="css/style.css">
+ <!-- link with bootstrap online-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <!-- -----link with social media icon  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+</head>
+<body>
+<!------------- header line ----------->
+<div class="container-fluid head">
+  <div class="row">
+    <div class="col-lg-10 text-lg-left col-sm-6 owner">
+      <span>𝓐𝓶𝓲𝓽 𝓚𝓾𝓶𝓪𝓻 </span>  
+      <span><i class="fa fa-mobile" aria-hidden="true"> </i> <a class="mobile" href="tel:+8976557757"><b>𝟾𝟿𝟽𝟼𝟻𝟻𝟽𝟽𝟻</b></a></span>
+    </div>
+    <div class="col-lg-1 col-sm-6 text-center appoint">
+        <a class="fa app" style="font-size: 35px;"  data-bs-toggle="modal" data-bs-target="#exampleModal">
+        &#xf2be;</a> 
+    </div>
+  </div>
+</div>
+
+<!-------- modal for appoint direct ---------->
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="col-md pt-5 appoint_modal">
+      <h2>Eye Test Appointment Booking </h2><br>
+      <form class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip01" class="form-label">Your Name</label>
+          <input type="text" class="form-control" id="validationTooltip01" placeholder="Enter Name" required>
+          <div class="valid-tooltip">
+            Looks good!
+          </div>
+        </div>
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip02" class="form-label">Mobile No.</label>
+          <input type="number" class="form-control" id="validationTooltip02" placeholder="Mobile No." required>
+          <div class="valid-tooltip">
+            Looks good!
+          </div>
+        </div>
+        
+
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip04" class="form-label">Location</label>
+          <select class="form-select" id="validationTooltip04" required>
+            <option selected disabled value="">Choose...</option>
+            <option>Borivali</option>
+            <option>Kandivali</option>
+            <option>Dahisar</option>
+            <option>Mira Road</option>
+          </select>
+
+        </div>
+
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltipUsername" class="form-label">Enter Your Address</label>
+          <div class="input-group has-validation">
+             <label for="exampleFormControlTextarea1" class="form-label"></label>
+              <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            <div class="invalid-tooltip">
+              Please choose a unique and valid username.
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <!-- <button class="btn btn-primary" type="submit">Submit form</button> -->
+          <button type="button" class="btn btn-outline-success">Book Now</button>
+        </div>
+      </form>
+    </div>  
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- navbar section    -->    
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  
+  <div class="container">
+    
+    <a class="navbar-brand d-lg-none" href="index.html">
+      <img src="img/logo.png" alt="Logo" width="60">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav mx-auto align-items-lg-center">
+          <li class="nav-item dropdown"><a class="nav-link" data-bs-toggle="dropdown" id="dropdownMenuButton1"  href="#">Eyeglasses▾</a>
+            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+              <li><a class="dropdown-item" href="eye.html">Men</a></li>
+              <li><a class="dropdown-item" href="eye.html">Women</a></li>
+              <li><a class="dropdown-item" href="eye.html">Children</a></li>
+              <li><a class="dropdown-item" href="eye.html">Unisex</a></li>
+            </ul>
+          </li>  
+
+
+          <li class="nav-item"><a class="nav-link" href="sunglass.html">Sunglasses</a></li>
+
+          <li class="nav-item d-none d-lg-block mx-4">
+            <a class="navbar-brand m-0" href="index.html">
+              <img src="img/logo.png" alt="Logo" width="70">
+            </a>
+          </li>
+          
+        <li class="nav-item"><a class="nav-link" href="lens.html">Lens</a></li>  
+        <li class="nav-item"><a class="nav-link" href="access.html">Accessories</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav> 
+
+
+
+
+<!-- banner section -->
+
+   <!-- <div id="carouselExampleRide" class="carousel slide pb-5" data-bs-ride="true">
+  <div class="carousel-inner">
+    <div class="carousel-item active img-fluid" data-bs-interval="7000">
+      <img src="img/sunglass02.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div> -->
+
+<div class="conatiner-fluid">
+    <div class="row">
+        <img src="img/access_banner.jpg" alt="">
+    </div>
+</div>
+
+<!-- main body section -->
+
+
+
+<!-- type of optical -->
+
+
+
+
+
+
+<!-------------- type of client --------------------->
+
+  
+  <main class="main bd-grid">
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c1.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c2.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c3.png  " alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c4.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+  </main>
+  <main class="main bd-grid">
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c1.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c2.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c3.png  " alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c4.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+  </main>
+    <main class="main bd-grid">
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c1.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c2.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c3.png  " alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c4.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+  </main>
+  <main class="main bd-grid">
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c1.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c2.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c3.png  " alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c4.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+  </main>
+    <main class="main bd-grid">
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c1.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c2.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c3.png  " alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+
+      <article class="card">
+          <div class="card__img">
+              <img src="img/c4.png" alt="">
+          </div>
+          <div class="card__name">
+              <p>AIR ZOOM PEGASUS</p>
+          </div>
+          <div class="card__precis">
+              <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+              
+              <div>
+                  <span class="card__preci card__preci--before">₹990.00</span>
+                  <span class="card__preci card__preci--now">₹749.00</span>
+              </div>
+              <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+          </div>
+      </article>
+  </main>
+  <main class="main bd-grid">
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c1.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c2.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c3.png  " alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="card__img">
+            <img src="img/c4.png" alt="">
+        </div>
+        <div class="card__name">
+            <p>AIR ZOOM PEGASUS</p>
+        </div>
+        <div class="card__precis">
+            <a href="" class="card__icon" ><ion-icon name="heart-outline"></ion-icon></a>
+            
+            <div>
+                <span class="card__preci card__preci--before">₹990.00</span>
+                <span class="card__preci card__preci--now">₹749.00</span>
+            </div>
+            <a href="" class="card__icon"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </article>
+  </main>
+
+  <!-- ICONS -->
+  <script src="https://unpkg.com/ionicons@5.0.0/dist/ionicons.js"></script>
+
+
+  
+<!-- book for eye text and checking   -->
+<!--  
+<div class="container">
+  <div class="row">
+    <div class="col-md-7  text-center book">
+      <img src="img/check2.jpg" width="100%" alt="">
+    </div>
+    <div class="col-md-5 pt-5 pb-5 book_form">
+      <h2>Eye Test Appointment Booking </h2>
+      <form class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip01" class="form-label">Your Name</label>
+          <input type="text" class="form-control" id="validationTooltip01" placeholder="Enter Name" required>
+          <div class="valid-tooltip">
+            Looks good!
+          </div>
+        </div>
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip02"  class="form-label">Mobile No.</label>
+          <input type="number" class="form-control" id="validationTooltip02" placeholder="Mobile No."  required>
+          <div class="valid-tooltip">
+            Looks good!
+          </div>
+        </div>
+        
+
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltip04" class="form-label">Location</label>
+          <select class="form-select" id="validationTooltip04" required>
+            <option selected disabled value="">Choose...</option>
+            <option>Borivali</option>
+            <option>Kandivali</option>
+            <option>Dahisar</option>
+            <option>Mira Road</option>
+          </select>
+
+        </div>
+
+        <div class="col-md-6 position-relative">
+          <label for="validationTooltipUsername" class="form-label">Enter Your Address</label>
+          <div class="input-group has-validation">
+             <label for="exampleFormControlTextarea1" class="form-label"></label>
+              <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            <div class="invalid-tooltip">
+              Please choose a unique and valid username.
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+
+
+        <div class="box-3">
+          <div class="btn btn-book_now">
+            <a href="" class="now"><span>Book Now</span></a>
+          </div>
+        </div>
+
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+ -->
+
+
+<!-- --------footer ----------->
+<div class="container-fluid footer mt-5">
+  <div class="row">
+    <div class="col-md-3 text-center pt-3">
+      <img src="img/logo.png" width="30%"  alt=""><br>
+      <h5 class=""> 𝓐𝓶𝓲𝓽 𝓚𝓾𝓶𝓪𝓻 </h5>
+      <h5><a class="mobile" href="tel:8976557757">𝟾𝟿𝟽𝟼𝟻𝟻𝟽𝟽𝟻</a></h5>
+    </div>
+    <div class="col-md-2">
+      <h3>About</h3>
+      <ul>
+        <li>Our Comapany</li>
+        <li>Stores</li>
+        <li>Contact Us</li>
+        <li>FAQ</li>
+      </ul>
+    </div>
+    <div class="col-md-2">
+            <h3>Shop</h3>
+      <ul>
+        <li>Eyeglasses</li>
+        <li>Sunglasses</li>
+        <li>Contact Lenses</li>
+        <li>Computer Glasses</li>
+        <li>Powered Glasses</li>
+        <li>Reading Glasses</li>
+      </ul>
+    </div>
+    <div class="col-md-2">
+      <h3>Eye Test</h3>
+      <ul>
+        <li>Home Test</li>
+        <li>In-Stores Test</li>
+      </ul>
+    </div>
+     <div class="col-md-2">
+      <h3>Other Link</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Terms & Conditions</li>
+        <li>Privacy policy</li>
+      </ul>
+      <div class="footer-social-links">
+        <a href="#" title="Facebook" target="_blank"><i class="fa fa-facebook"></i></a>
+        <a href="#" title="Youtube" target="_blank"><i class="fa fa-youtube"></i></a>
+        <a href="#" title="Instagram" target="_blank"><i class="fa fa-instagram"></i></a>
+        <a href="#" title="Telegram" target="_blank"><i class="fa fa-telegram"></i></a>
+        <a href="#" title="Google+" target="_blank"><i class="fa fa-google-plus"></i></a>
+        
+        
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid bg-black">
+  <div class="row">
+    <div class="col-md text-white">
+      <p>Chasma_Bazar@2026</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+</body>
+</html>

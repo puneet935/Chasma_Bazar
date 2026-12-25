@@ -1,8 +1,15 @@
+
 /* -------header parts----------- */
+.owner {
+  text-shadow:1px 3px 5px rgb(67, 66, 66) ;
+  padding-bottom: 15px;
+  /* margin-left: 5px; */
+
+}
+
 .head{
   background-color: #e4f6fc;
   padding:10px 0 ;
-  
 }
 .app {
   color: #50d1fc;
@@ -28,11 +35,11 @@
 
 /* ------optical frame, metal, glasses ---------*/
 .sunglass{
-    background-image: url(../img/sunglass02.jpg);
+    background-image: url(../img/sunglass1.jpg);
     background-repeat: no-repeat;
     background-size: 100%; 
     background-attachment: fixed;
-    height: 350px;
+    height: 400px;
     width: 100%;
     background-position: 0%;
     color: rgb(6, 64, 102);
@@ -56,11 +63,53 @@
 }
 
 .book_form{
-  
-  /* background-color: none; */
   padding: 15px;
-  /* margin-left: 5px; */
+  background-color: #d3ecf0;
 }
+ /* book btn */
+.now{
+  text-decoration: none;
+  color: black;
+}
+
+.btn-book_now {
+  color: #8dc8eb;
+  transition: all 0.5s;
+  position: relative;
+}
+.btn-book_now::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background-color: rgba(9, 138, 177, 0.473);
+  transition: all 0.3s;
+}
+.btn-book_now:hover::before {
+  opacity: 0 ;
+  transform: scale(0.5,0.5);
+}
+.btn-book_now::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0;
+  transition: all 0.3s;
+  border: 1px solid rgba(33, 186, 233, 0.767);
+  transform: scale(1.2,1.2);
+}
+.btn-book_now:hover::after {
+  opacity: 1;
+  transform: scale(1,1);
+}
+  
 .book_form h2 {
   text-align: center;
   text-shadow:1px 4px 5px rgb(67, 66, 66) ;
@@ -306,7 +355,7 @@ article:nth-child(4){
     padding: 0 1.5rem;
 }
 
-/*-- FOOTER --*/
+/*---------- FOOTER ----------------*/
 
 footer{
   text-align: center;
@@ -509,3 +558,71 @@ body { background-color: #eee; }
 .footer-social-links a:hover:before{
     background: #111;
 }
+
+/* ===============  men opticle optional ========================= */
+
+/* ================new navbar========================== */
+ /* Outer container hides the overflow */
+    .slider-container {
+      width: 110%;
+      max-width: 1000px;
+      overflow: hidden;
+      background: #ffffff;
+      border-radius: 8px;
+    }
+
+    /* Track holds all images in a single horizontal row */
+    .slider-track {
+      display: flex;
+      width: max-content;
+      animation: scroll 20s linear infinite;
+    }
+
+    /* Pause the slider when the user hovers over it */
+    .slider-container:hover .slider-track {
+      animation-play-state: paused;
+    }
+
+    /* Individual image styling */
+    .slide1 {
+      width: 250px;
+      height: 160px;
+      margin-right: 20px; /* Spacing between images */
+      flex-shrink: 0;
+      border: 1px solid rgb(6, 209, 250);
+      padding: 20px 0;
+      cursor: pointer;
+      background-color: #4edbf11a;
+      border-radius: 15px;
+    } 
+        .slide2 {
+      width: 250px;
+      height: 160px;
+      margin-right: 20px; /* Spacing between images */
+      flex-shrink: 0;
+      border: 1px solid rgb(250, 6, 226);
+      padding: 20px 0;
+      cursor: pointer;
+      background-color: #e94ef11a;
+      border-radius: 15px;
+    } 
+
+    .slide1 img {
+      /* width: 300px;
+      height: 120px; */
+      padding: 5px 5px;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+    }
+
+        /* Smooth infinite scroll animation */
+    @keyframes scroll {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        /* Moves halfway (the exact length of the first set of images) */
+        transform: translateX(-50%);
+      }
+    }
