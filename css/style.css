@@ -590,21 +590,21 @@ body { background-color: #eee; }
       margin-right: 20px; /* Spacing between images */
       flex-shrink: 0;
       border: 1px solid rgb(6, 209, 250);
-      padding: 20px 0;
+      padding: 50px;
       cursor: pointer;
       background-color: #4edbf11a;
-      border-radius: 15px;
+      border-radius: 90%;
     } 
-        .slide2 {
+    .slide2 {
       width: 250px;
       height: 160px;
       margin-right: 20px; /* Spacing between images */
       flex-shrink: 0;
       border: 1px solid rgb(250, 6, 226);
-      padding: 20px 0;
+      padding: 50px;
       cursor: pointer;
       background-color: #e94ef11a;
-      border-radius: 15px;
+      border-radius: 100%;
     } 
 
     .slide1 img {
@@ -612,7 +612,7 @@ body { background-color: #eee; }
       height: 120px; */
       padding: 5px 5px;
       object-fit: cover;
-      border-radius: 6px;
+      /* border-radius: 15px; */
       display: block;
     }
 
@@ -626,3 +626,102 @@ body { background-color: #eee; }
         transform: translateX(-50%);
       }
     }
+
+ 
+/*--------- eye page modal next effect -------------- */
+.more { 
+  text-decoration: none;
+
+}    
+.more {
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 0;
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  /* text-transform: uppercase; */
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+
+.more:hover {
+  letter-spacing: 3px;
+  background-color: hsl(190, 80%, 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
+}
+
+.more:active {
+  letter-spacing: 3px;
+  background-color: hsl(190, 80%, 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
+/*-------- men women child inisex next btn effect -------*/
+   
+.more1 {
+  text-decoration: none;
+  color: #111;
+  border: 1px solid rgb(19, 216, 251);
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  /* text-transform: uppercase; */
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+
+.more1:hover {
+  letter-spacing: 3px;
+  background-color: hsl(190, 80%, 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
+}
+
+/*----- for women------ */
+.more01:active {
+  letter-spacing: 3px;
+  background-color: hsl(190, 80%, 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
+.more01 {
+  text-decoration: none;
+  color: #111;
+  border: 1px solid rgb(247, 19, 251);
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  /* text-transform: uppercase; */
+  font-size: 15px;
+  transition: all 0.5s ease;
+}
+
+.more01:hover {
+  letter-spacing: 3px;
+  background-color:hsl(302, 95%, 59%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(240, 59, 231) 0px 0px 0px 0px;
+
+.more01:active {
+  letter-spacing: 3px;
+  background-color: hsl(302, 95%, 59%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(240, 59, 231) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
