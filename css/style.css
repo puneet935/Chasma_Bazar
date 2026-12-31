@@ -18,9 +18,46 @@
   cursor: pointer;
   text-decoration: none;
 }
+
+/*----------- appoint modal--------  */
 .appoint_modal {
   padding: 15px;
 }
+
+.modal_book {
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  /* text-transform: uppercase; */
+  font-size: 15px;
+  transition: all 0.5s ease;
+  border: 1px solid  hsl(190, 80%, 48%);
+  color: #034853;
+}
+
+.modal_book:hover {
+  letter-spacing: 3px;
+  background-color: hsl(190, 80%, 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
+}
+
+.modal_book:active {
+  letter-spacing: 3px;
+  background-color: hsl(190, 80%, 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+
+
+
+
+
 .modal h2 {
   color: #177d9ffa;
   text-align: center;
@@ -589,11 +626,11 @@ body { background-color: #eee; }
       height: 160px;
       margin-right: 20px; /* Spacing between images */
       flex-shrink: 0;
-      border: 1px solid rgb(6, 209, 250);
+      border: 1px solid rgba(108, 220, 243, 0.849);
       padding: 50px;
       cursor: pointer;
-      background-color: #4edbf11a;
-      border-radius: 90%;
+      /* background-color: #4edbf11a; */
+       border-radius: 15px 50px;
     } 
     .slide2 {
       width: 250px;
@@ -603,8 +640,8 @@ body { background-color: #eee; }
       border: 1px solid rgb(250, 6, 226);
       padding: 50px;
       cursor: pointer;
-      background-color: #e94ef11a;
-      border-radius: 100%;
+      /* background-color: #e94ef11a; */
+      border-radius: 15px 50px;
     } 
 
     .slide1 img {
@@ -629,6 +666,22 @@ body { background-color: #eee; }
 
  
 /*--------- eye page modal next effect -------------- */
+.add_card {
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 1px solid rgb(19, 216, 251);
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  font-size: 15px;
+  transition: all 0.5s ease;
+  color: #034853;
+}
+
+
+
+
 .more { 
   text-decoration: none;
 
@@ -637,13 +690,13 @@ body { background-color: #eee; }
   padding: 10px 20px;
   border-radius: 50px;
   cursor: pointer;
-  border: 0;
+  border: 1px solid rgb(19, 216, 251);
   background-color: white;
   box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
   letter-spacing: 1.5px;
-  /* text-transform: uppercase; */
   font-size: 15px;
   transition: all 0.5s ease;
+  color: #034853;
 }
 
 .more:hover {
@@ -686,7 +739,7 @@ body { background-color: #eee; }
   box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
 }
 
-/*----- for women------ */
+
 .more01:active {
   letter-spacing: 3px;
   background-color: hsl(190, 80%, 48%);
@@ -696,6 +749,8 @@ body { background-color: #eee; }
   transition: 100ms;
 }
 
+
+/*----- for women------ */
 .more01 {
   text-decoration: none;
   color: #111;
